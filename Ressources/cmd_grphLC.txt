@@ -1,0 +1,5 @@
+plot "graphe_LC.txt" using 1:2 title 'évolution de temp' with lines
+
+set term postscript portrait
+set output "vitesse_LC.ps"
+set size 0.7, 0.7

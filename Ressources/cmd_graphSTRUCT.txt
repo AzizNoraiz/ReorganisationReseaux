@@ -1,0 +1,12 @@
+plot "graphe_ABR.txt" using 1:2 title 'ARBRE' with lines
+
+
+
+replot "graphe_HACHAGE.txt" using 1:4 title 'HACHAGE 100' with lines
+replot "graphe_HACHAGE.txt" using 1:5 title 'HACHAGE 1000' with lines
+replot "graphe_HACHAGE.txt" using 1:6 title 'HACHAGE 10000' with lines
+
+
+set term postscript portrait
+set output "vitesse_STRUCT.ps"
+set size 0.7, 0.7

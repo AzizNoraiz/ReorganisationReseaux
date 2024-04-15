@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "*.ml": "xml",
+        "Rec_Reseau_v1.C": "cpp"
+    }
+}
